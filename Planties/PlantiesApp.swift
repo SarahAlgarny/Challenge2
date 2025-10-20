@@ -11,7 +11,9 @@ import SwiftUI
 struct PlantiesApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            Splash()
+            AddPlant()
+            PlantDone()
         }
     }
 }
