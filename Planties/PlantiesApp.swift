@@ -12,8 +12,7 @@ struct PlantiesApp: App {
     var body: some Scene {
         WindowGroup {
             Splash()
-            AddPlant()
-            PlantDone()
+            
         }
     }
 }
